@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ertiga Online Shop - About Us</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="icon" type="image/x-icon" href="img/icon.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f5f5;
+    }
+
+    /* الهيدر */
+    .navbar-custom {
+      background-color: #ff7f00; /* نفس لون البرتقالي لموقعك */
+    }
+
+    .navbar-custom .nav-link {
+      color: white;
+      font-weight: 500;
+    }
+
+    .btn-custom {
+      background-color: #ff7f00;
+      color: white;
+      border: none;
+    }
+
+    .btn-custom:hover {
+      background-color: #e06700;
+    }
+
+    /* المودال */
+    .modal-content {
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .modal-header {
+      background-color: #ff7f00;
+      color: white;
+      border-bottom: none;
+    }
+
+    .modal-body {
+      padding: 2rem;
+      color: #333;
+    }
+
+    .modal-body h4 {
+      color: #ff7f00;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- الهيدر -->
+  <nav class="navbar navbar-expand-lg navbar-custom">
+    <div class="container">
+      <a class="navbar-brand text-white fw-bold" href="index.html">
+        <i class="fas fa-shopping-cart"></i> Ertiqa Online Shop
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="checkout.html">Checkout</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- المحتوى -->
+  <div class="container mt-5 text-center">
+    <h1>Welcome to Ertiqa Online Shop 🛒</h1>
+    <p class="lead">We provide the best electronics and gadgets at amazing prices.</p>
+    <button type="button" class="btn btn-custom" id="openModal">About Us</button>
+  </div>
+
+  <!-- المودال -->
+  <div class="modal fade" id="ajaxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">About Us</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body" id="modalContent">
+          <h4>Who We Are</h4>
+          <p>Ertiga Online Shop is your one-stop destination for the latest electronics, appliances, and mobile devices. Our mission is to provide high-quality products at affordable prices while ensuring a seamless shopping experience for our customers.</p>
+          <h4>Our Mission</h4>
+          <p>To bring technology closer to you by offering a wide range of gadgets and electronics with exceptional customer support and fast delivery.</p>
+          <h4>Why Choose Us?</h4>
+          <ul>
+            <li>High-quality and certified products.</li>
+            <li>Competitive pricing.</li>
+            <li>Secure payment and easy checkout.</li>
+            <li>24/7 customer support.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bootstrap JS + jQuery -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    $("#openModal").click(function(){
+      $("#ajaxModal").modal("show");
+    });ار
+  </script>
+
+</body>
+</html>
